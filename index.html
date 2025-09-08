@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+    <style>
+          body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            
+            }
+        .parent{
+            width: 320px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4%;
+        }
+        .button div{
+            /* text-align: center; */
+            background: #f1f1f1;
+            padding: 10px;
+            flex: 1;
+            margin: 0 5px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .button{
+             display: flex;
+             justify-content: space-between;
+        }
+        .coments{
+            width: 200px;
+            
+        }
+        .sos{
+            width: 95%;
+            padding: 8px;
+            border: none;
+            text-align: center;
+            border-radius: 12px;
+            background:#333;
+            color: white;
+            font-weight: bold;
+            margin: 15px 0;
+            cursor: pointer;
+        }
+        .pay-btn{
+            width: 95%;
+            padding: 12px;
+            border: none;
+            text-align: center;
+            border-radius: 10px;
+            background: #333;
+             color: white;
+            font-weight: bold;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        }
+        table th, table td {
+        font-size: 13px;
+        padding: 6px;
+        border-bottom: 1px solid #ddd;
+        text-align: center;
+        }
+        .para{
+            text-align: center;
+            cursor: pointer;
+        }
+        .Bills h4 {
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+        .card{
+            border-radius: 12px;
+            background-color:#f1f1f1;
+            padding: 8%;
+            margin-bottom: 5%;
+            cursor: pointer;
+        }
+        .raise-btn{
+            width: 95%;
+            border-radius: 12px;
+            background:#333;
+            padding: 8px;
+            border: none;
+            text-align: center;
+            margin-top: 8px;
+            margin-bottom: 2px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            display: inline-block;
+            text-decoration: none;
+
+        }
+         input, select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin: 6px 0;
+        }
+        i{
+            font-size: large;
+        }
+        body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+.parent {
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  background: #fff;
+}
+
+/* 📱 Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+  body {
+    flex-direction: column; /* stack vertically */
+    align-items: center;
+    padding: 10px;
+  }
+  .parent {
+    width: 95%; /* take most of the screen */
+    margin-bottom: 20px;
+  }
+}
+
+/* 💻 Tablet (601px to 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .parent {
+    width: 45%; /* two per row */
+  }
+}
+
+/* 🖥️ Desktop (above 1024px) */
+@media (min-width: 1025px) {
+  body {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .parent {
+    width: 320px; /* fixed card style */
+  }
+}
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="navbar">
+            <span>App</span>
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+        <h4>Good morning,Akash!</h4>
+        <div class="coments">
+            <textarea name="" id=""></textarea>
+        </div>
+        <div class="button">
+            <div><i class="fa-solid fa-money-bill"></i> <br>Ourstanding bills</div>
+            <div><i class="fa-regular fa-book"></i><br>Complaint status</div>
+            <div><i class="fa-solid fa-calendar-minus"></i> <br>Next meeting</div>
+        </div>
+        <div class="sos">SOS</div>
+        <div class="Bills">
+            <h4>Utility Bills</h4>
+            <table>
+                <tr><th>Month</th><th>Amount</th><th>Due Date</th></tr>
+                <tr><td>Aug</td><td>₹1500</td><td>10 Sep</td></tr>
+                <tr><td>Sep</td><td>₹1200</td><td>10 Oct</td></tr>
+            </table>
+            <div class="pay-btn">pay</div>
+            <p class="para">Payment History</p>
+        </div>
+        <div class="Bills">
+            <h4>Meetings & Notifications</h4>
+            <div class="card">Upcoming meeting info here</div>
+            <div class="card">Status updates here</div>
+        </div>
+    </div>
+
+     <div class="parent">
+        <div class="navbar">
+            <span>Parking Management</span>
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+
+        <div class="card">Your Allocated Spot <i class="fa-solid fa-location-dot"></i></div>
+        <div class="card">Wrong Parking <i class="fa-solid fa-square-parking"></i></div>
+        <div class="card">Community <i class="fa-solid fa-angle-down"></i></div>
+
+        <button class="sos"><i class="fa-solid fa-bullhorn"></i> SOS</button>
+
+        <div class="bills">
+            <h4>Issue/Complaint Management</h4>
+            <!-- <button class="raise-btn">Raise a Complaint</button> -->
+             <a href="complaint.html" class="raise-btn">Raise a Complaint</a>
+
+            <select><option>Type</option></select>
+            <select><option>Description</option></select>
+            <form>
+            <label>Upload Image:</label>
+            <input type="file" name="photo">
+            </form>
+        </div>
+          <div class="section">
+            <h3>Floor & Unit Info</h3>
+            <input type="text" placeholder="Block">
+            <input type="text" placeholder="Floor">
+            <input type="text" placeholder="Unit">
+        </div>
+        <center><button type="submit" onclick="submitProblem()">submit</button></center>
+    </div>
+    <div id="message"></div>
+    <script src="script.js"></script>
+</body>
+</html>
